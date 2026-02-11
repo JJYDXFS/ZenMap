@@ -1,0 +1,331 @@
+[
+  {
+    "id": "lingyin",
+    "name": "灵隐寺",
+    "type": "temple",
+    "address": "西湖区灵隐路法云弄1号",
+    "lat": 30.2397,
+    "lng": 120.0998,
+    "mapX": 320,
+    "mapY": 280
+  },
+  {
+    "id": "jingci",
+    "name": "净慈寺",
+    "type": "temple",
+    "address": "西湖区南山路56号",
+    "lat": 30.2295,
+    "lng": 120.1497,
+    "mapX": 420,
+    "mapY": 400,
+    "note": "南屏晚钟"
+  },
+  {
+    "id": "faxi",
+    "name": "法喜寺",
+    "type": "temple",
+    "address": "西湖区天竺路338号",
+    "lat": 30.2277,
+    "lng": 120.0883,
+    "mapX": 300,
+    "mapY": 320,
+    "note": "求姻缘热门"
+  },
+  {
+    "id": "fajing",
+    "name": "法净寺",
+    "type": "temple",
+    "address": "西湖区天竺路112号",
+    "lat": 30.2312,
+    "lng": 120.0925,
+    "mapX": 310,
+    "mapY": 305
+  },
+  {
+    "id": "fajing-xia",
+    "name": "法镜寺",
+    "type": "temple",
+    "address": "西湖区天竺路66号",
+    "lat": 30.2341,
+    "lng": 120.0956,
+    "mapX": 315,
+    "mapY": 295
+  },
+  {
+    "id": "taoguang",
+    "name": "韬光寺",
+    "type": "temple",
+    "address": "西湖区灵隐景区内",
+    "lat": 30.2467,
+    "lng": 120.0945,
+    "mapX": 310,
+    "mapY": 260
+  },
+  {
+    "id": "yongfu",
+    "name": "永福寺",
+    "type": "temple",
+    "address": "西湖区灵隐景区内",
+    "lat": 30.2423,
+    "lng": 120.0978,
+    "mapX": 315,
+    "mapY": 270
+  },
+  {
+    "id": "lingshun",
+    "name": "灵顺寺",
+    "type": "temple",
+    "address": "西湖区北高峰顶",
+    "lat": 30.2512,
+    "lng": 120.0856,
+    "mapX": 295,
+    "mapY": 245,
+    "note": "天下第一财神庙"
+  },
+  {
+    "id": "jingshan",
+    "name": "径山寺",
+    "type": "temple",
+    "address": "余杭区径山镇径山",
+    "lat": 30.3833,
+    "lng": 119.8667,
+    "mapX": 160,
+    "mapY": 120,
+    "note": "茶道起源"
+  },
+  {
+    "id": "xiangji",
+    "name": "香积寺",
+    "type": "temple",
+    "address": "拱墅区香积寺巷1号",
+    "lat": 30.2875,
+    "lng": 120.1567,
+    "mapX": 440,
+    "mapY": 200
+  },
+  {
+    "id": "huiyin",
+    "name": "慧因高丽寺",
+    "type": "temple",
+    "address": "西湖区赤山埠",
+    "lat": 30.2256,
+    "lng": 120.1312,
+    "mapX": 370,
+    "mapY": 380
+  },
+  {
+    "id": "hupao",
+    "name": "虎跑寺",
+    "type": "temple",
+    "address": "西湖区虎跑路39号",
+    "lat": 30.2156,
+    "lng": 120.1289,
+    "mapX": 365,
+    "mapY": 420,
+    "note": "虎跑梦泉"
+  },
+  {
+    "id": "yunqi",
+    "name": "云栖寺",
+    "type": "temple",
+    "address": "西湖区云栖竹径内",
+    "lat": 30.2012,
+    "lng": 120.1045,
+    "mapX": 340,
+    "mapY": 460
+  },
+  {
+    "id": "lian",
+    "name": "理安寺",
+    "type": "temple",
+    "address": "西湖区九溪景区内",
+    "lat": 30.2089,
+    "lng": 120.1123,
+    "mapX": 350,
+    "mapY": 440
+  },
+  {
+    "id": "liuhe",
+    "name": "六和塔",
+    "type": "temple",
+    "address": "西湖区之江路16号",
+    "lat": 30.2017,
+    "lng": 120.1198,
+    "mapX": 360,
+    "mapY": 470,
+    "note": "塔内有寺院"
+  },
+  {
+    "id": "haichao",
+    "name": "海潮寺",
+    "type": "temple",
+    "address": "上城区海潮寺巷",
+    "lat": 30.2456,
+    "lng": 120.1789,
+    "mapX": 500,
+    "mapY": 320
+  },
+  {
+    "id": "guangfu",
+    "name": "广福禅寺",
+    "type": "temple",
+    "address": "西湖区文二西路",
+    "lat": 30.2856,
+    "lng": 120.0845,
+    "mapX": 290,
+    "mapY": 180
+  },
+  {
+    "id": "baoxian",
+    "name": "报先寺",
+    "type": "temple",
+    "address": "西湖区西溪街道西溪路",
+    "lat": 30.2712,
+    "lng": 120.0756,
+    "mapX": 270,
+    "mapY": 200
+  },
+  {
+    "id": "yongxing",
+    "name": "永兴寺",
+    "type": "temple",
+    "address": "西湖区留下街道西溪路",
+    "lat": 30.2567,
+    "lng": 120.0578,
+    "mapX": 250,
+    "mapY": 230
+  },
+  {
+    "id": "fahua",
+    "name": "法华寺",
+    "type": "temple",
+    "address": "西湖区西溪路西马路（老东岳村）",
+    "lat": 30.2634,
+    "lng": 120.0645,
+    "mapX": 260,
+    "mapY": 215
+  },
+  {
+    "id": "baopu",
+    "name": "抱朴道院",
+    "type": "taoist",
+    "address": "西湖区葛岭",
+    "lat": 30.2567,
+    "lng": 120.1456,
+    "mapX": 400,
+    "mapY": 300,
+    "note": "葛洪炼丹处"
+  },
+  {
+    "id": "fuxing",
+    "name": "福星观",
+    "type": "taoist",
+    "address": "西湖区玉皇山顶",
+    "lat": 30.2156,
+    "lng": 120.1423,
+    "mapX": 390,
+    "mapY": 400
+  },
+  {
+    "id": "laoyuhuang",
+    "name": "老玉皇宫",
+    "type": "taoist",
+    "address": "西湖区玉皇山半山腰",
+    "lat": 30.2189,
+    "lng": 120.1412,
+    "mapX": 385,
+    "mapY": 390
+  },
+  {
+    "id": "chenghuang",
+    "name": "城隍阁",
+    "type": "taoist",
+    "address": "上城区吴山3号",
+    "lat": 30.2456,
+    "lng": 120.1689,
+    "mapX": 460,
+    "mapY": 360
+  },
+  {
+    "id": "dongyue",
+    "name": "东岳庙",
+    "type": "taoist",
+    "address": "西湖区老东岳57号",
+    "lat": 30.2612,
+    "lng": 120.0623,
+    "mapX": 255,
+    "mapY": 220
+  },
+  {
+    "id": "yuewang",
+    "name": "岳王庙",
+    "type": "shrine",
+    "address": "西湖区北山街80号",
+    "lat": 30.2523,
+    "lng": 120.1423,
+    "mapX": 390,
+    "mapY": 300
+  },
+  {
+    "id": "yuqian",
+    "name": "于谦祠",
+    "type": "shrine",
+    "address": "西湖三台山麓",
+    "lat": 30.2312,
+    "lng": 120.1323,
+    "mapX": 375,
+    "mapY": 380
+  },
+  {
+    "id": "qianwang",
+    "name": "钱王祠",
+    "type": "shrine",
+    "address": "上城区南山路11号（柳浪闻莺公园内）",
+    "lat": 30.2412,
+    "lng": 120.1623,
+    "mapX": 440,
+    "mapY": 370
+  },
+  {
+    "id": "yuewang-xiaoshan",
+    "name": "越王祠",
+    "type": "shrine",
+    "address": "萧山区湘湖路132号的湘湖旅游度假区内",
+    "lat": 30.1512,
+    "lng": 120.2345,
+    "mapX": 580,
+    "mapY": 480
+  },
+  {
+    "id": "huashen",
+    "name": "花神庙",
+    "type": "other",
+    "address": "西湖区西溪湿地内",
+    "lat": 30.2756,
+    "lng": 120.0523,
+    "mapX": 240,
+    "mapY": 190
+  },
+  {
+    "id": "fenghuang",
+    "name": "凤凰寺",
+    "type": "other",
+    "address": "上城区中山中路227号",
+    "lat": 30.2534,
+    "lng": 120.1678,
+    "mapX": 455,
+    "mapY": 310,
+    "note": "清真寺"
+  },
+  {
+    "id": "kongmiao",
+    "name": "孔庙",
+    "type": "other",
+    "address": "上城区府学巷8号",
+    "lat": 30.2478,
+    "lng": 120.1712,
+    "mapX": 465,
+    "mapY": 330,
+    "note": "文庙"
+  }
+]

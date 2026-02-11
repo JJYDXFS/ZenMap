@@ -1,0 +1,696 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  padding: 20px 32px;
+  background: var(--bg-card);
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.header h1 {
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: var(--text-primary);
+}
+
+.header-stats {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.progress-bar {
+  width: 120px;
+  height: 8px;
+  background: var(--bg-secondary);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--color-visited), #8bc99a);
+  border-radius: 4px;
+  transition: width 0.4s ease;
+}
+
+.header p {
+  color: var(--text-secondary);
+  font-size: 14px;
+  min-width: 50px;
+}
+
+.btn-reset {
+  background: none;
+  border: none;
+  padding: 4px;
+  cursor: pointer;
+  color: var(--text-secondary);
+  opacity: 0.6;
+  transition: opacity 0.15s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-reset:hover {
+  opacity: 1;
+  color: var(--text-primary);
+}
+
+.main {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+  height: calc(100vh - 64px);
+}
+
+/* 侧边栏 - 固定宽度，独立滚动 */
+.sidebar {
+  width: 300px;
+  min-width: 300px;
+  background: var(--bg-card);
+  padding: 20px;
+  border-right: 1px solid var(--border-color);
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  flex-shrink: 0;
+}
+
+/* 今日小确幸 */
+.lucky-card {
+  background: linear-gradient(135deg, #f8f6f3 0%, #f0ede8 100%);
+  border-radius: 12px;
+  padding: 16px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.lucky-card h2 {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 12px;
+}
+
+.lucky-result {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px;
+  background: var(--bg-card);
+  border-radius: 8px;
+  margin-bottom: 12px;
+  cursor: pointer;
+  transition: transform 0.15s;
+}
+
+.lucky-result:hover {
+  transform: scale(1.02);
+}
+
+.lucky-result .emoji {
+  font-size: 20px;
+}
+
+.lucky-result .name {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.lucky-hint {
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin-bottom: 12px;
+}
+
+.btn-lucky {
+  width: 100%;
+  padding: 10px 16px;
+  background: var(--text-primary);
+  color: var(--bg-card);
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.btn-lucky:hover {
+  opacity: 0.85;
+}
+
+/* 折叠列表 */
+.accordion {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.accordion-item {
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--bg-secondary);
+}
+
+.accordion-header {
+  display: flex;
+  align-items: center;
+  padding: 12px 14px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.accordion-header:hover {
+  background: var(--bg-primary);
+}
+
+.accordion-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.legend-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.accordion-count {
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-right: 12px;
+}
+
+.accordion-arrow {
+  font-size: 16px;
+  color: var(--text-secondary);
+  width: 20px;
+  text-align: center;
+}
+
+.accordion-content {
+  list-style: none;
+  background: var(--bg-card);
+  border-top: 1px solid var(--border-color);
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.temple-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  cursor: pointer;
+  transition: background 0.15s;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.temple-item:last-child {
+  border-bottom: none;
+}
+
+.temple-item:hover {
+  background: var(--bg-secondary);
+}
+
+.temple-item.visited .name {
+  color: var(--text-secondary);
+}
+
+.temple-item .emoji {
+  font-size: 16px;
+}
+
+.temple-item .name {
+  flex: 1;
+  font-size: 13px;
+}
+
+.temple-item .check {
+  color: var(--color-visited);
+  font-size: 12px;
+}
+
+/* 地图区域 - 固定位置 */
+.map-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-secondary);
+  overflow: hidden;
+  position: relative;
+}
+
+/* Leaflet 地图 */
+.leaflet-map {
+  width: 100%;
+  height: 100%;
+}
+
+/* 隐藏 Leaflet 默认标记背景 */
+.emoji-marker {
+  background: transparent !important;
+  border: none !important;
+}
+
+/* 弹窗样式 */
+.popup-content {
+  text-align: center;
+  padding: 4px;
+}
+
+.popup-content strong {
+  font-size: 15px;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.popup-content p {
+  font-size: 12px;
+  color: #666;
+  margin: 4px 0;
+}
+
+.popup-btn {
+  margin-top: 10px;
+  padding: 6px 16px;
+  border: none;
+  border-radius: 4px;
+  background: #2c2c2c;
+  color: white;
+  font-size: 13px;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.popup-btn:hover {
+  opacity: 0.85;
+}
+
+.popup-btn.visited {
+  background: var(--color-visited);
+}
+
+/* glow 动画 */
+@keyframes glow {
+  from {
+    text-shadow: 0 0 10px #6b9b7a, 0 0 20px #6b9b7a;
+  }
+  to {
+    text-shadow: 0 0 15px #6b9b7a, 0 0 30px #6b9b7a, 0 0 40px #6b9b7a;
+  }
+}
+
+/* 小房子图标 */
+.temple-marker {
+  background: transparent !important;
+  border: none !important;
+}
+
+.lucky-house {
+  animation: house-glow 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes house-glow {
+  from {
+    filter: drop-shadow(0 0 4px rgba(107, 155, 122, 0.6));
+  }
+  to {
+    filter: drop-shadow(0 0 8px rgba(107, 155, 122, 0.9));
+  }
+}
+
+/* 功德+1 动画 */
+.merit-toast {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 28px;
+  font-weight: 600;
+  color: var(--color-visited);
+  text-shadow: 0 2px 8px rgba(107, 155, 122, 0.4);
+  pointer-events: none;
+  animation: merit-float 1.2s ease-out forwards;
+  z-index: 2000;
+}
+
+@keyframes merit-float {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(0.8);
+  }
+  50% {
+    opacity: 1;
+    transform: translate(-50%, -80%) scale(1.1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -120%) scale(1);
+  }
+}
+
+/* 跟随地图点的悬浮卡片 */
+.focus-card-floating {
+  position: absolute;
+  transform: translate(-50%, -100%);
+  z-index: 1000;
+  pointer-events: auto;
+  animation: card-pop-in 0.3s ease-out;
+}
+
+@keyframes card-pop-in {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -90%) scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -100%) scale(1);
+  }
+}
+
+.focus-card-content {
+  background: var(--bg-card);
+  padding: 14px 16px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  min-width: 180px;
+  max-width: 240px;
+  position: relative;
+}
+
+.focus-card-close {
+  position: absolute;
+  top: 6px;
+  right: 8px;
+  background: none;
+  border: none;
+  font-size: 18px;
+  color: var(--text-secondary);
+  cursor: pointer;
+  padding: 0;
+  line-height: 1;
+}
+
+.focus-card-close:hover {
+  color: var(--text-primary);
+}
+
+.focus-card-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  padding-right: 20px;
+}
+
+.focus-card-name {
+  font-weight: 600;
+  font-size: 15px;
+  color: var(--text-primary);
+}
+
+.focus-card-address {
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin: 0 0 4px;
+  line-height: 1.4;
+}
+
+.focus-card-ticket {
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin: 0 0 10px;
+}
+
+.focus-card-btn {
+  width: 100%;
+  padding: 8px 12px;
+  background: var(--text-primary);
+  color: var(--bg-card);
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.focus-card-btn:hover {
+  opacity: 0.85;
+}
+
+.focus-card-btn.visited {
+  background: var(--color-visited);
+}
+
+.focus-card-arrow {
+  position: absolute;
+  bottom: -6px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 12px;
+  height: 12px;
+  background: var(--bg-card);
+  transform: translateX(-50%) rotate(45deg);
+  box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* 缩放控制 */
+.zoom-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  background: var(--bg-card);
+  border-bottom: 1px solid var(--border-color);
+  flex-shrink: 0;
+}
+
+.zoom-controls button {
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-card);
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.zoom-controls button:hover {
+  background: var(--bg-secondary);
+}
+
+.zoom-controls button:last-child {
+  width: auto;
+  padding: 0 12px;
+  font-size: 13px;
+}
+
+.zoom-controls span {
+  font-size: 13px;
+  color: var(--text-secondary);
+  min-width: 45px;
+  text-align: center;
+}
+
+/* 地图包装器 - 可拖拽区域 */
+.map-wrapper {
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.map {
+  max-width: 100%;
+  max-height: 100%;
+  width: 900px;
+  height: auto;
+  background: var(--bg-card);
+  border-radius: 12px;
+  box-shadow: var(--shadow-md);
+  transform-origin: center;
+  transition: transform 0.1s ease-out;
+}
+
+/* 区轮廓 */
+.district-outline {
+  fill: var(--bg-secondary);
+  stroke: var(--border-color);
+  stroke-width: 1;
+  transition: fill 0.2s;
+}
+
+.district-outline:hover {
+  fill: #eaeaea;
+}
+
+.district-label {
+  font-size: 11px;
+  fill: var(--text-secondary);
+  font-weight: 500;
+  text-anchor: middle;
+  pointer-events: none;
+}
+
+/* 道路 */
+.map-road {
+  fill: none;
+  stroke: #ddd;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-dasharray: 8 4;
+}
+
+/* 地图元素 */
+.map-water {
+  fill: #d4e5ed;
+  stroke: none;
+}
+
+.map-river {
+  fill: none;
+  stroke: #c5dce8;
+  stroke-width: 12;
+  stroke-linecap: round;
+}
+
+.map-label {
+  font-size: 10px;
+  fill: #8aabb8;
+  font-weight: 500;
+  text-anchor: middle;
+  pointer-events: none;
+}
+
+/* 地图点位 */
+.map-point {
+  cursor: pointer;
+}
+
+.map-point circle {
+  transition: all 0.2s ease;
+}
+
+.map-point:hover circle {
+  r: 9;
+}
+
+.map-point.visited circle {
+  opacity: 0.6;
+}
+
+.map-point.lucky circle {
+  animation: pulse 2s infinite;
+}
+
+.lucky-ring {
+  animation: ring-pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+}
+
+@keyframes ring-pulse {
+  0%, 100% { opacity: 1; r: 14; }
+  50% { opacity: 0.5; r: 18; }
+}
+
+/* 弹窗 */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal {
+  background: var(--bg-card);
+  padding: 28px;
+  min-width: 340px;
+  max-width: 420px;
+  border-radius: 12px;
+  box-shadow: var(--shadow-md);
+}
+
+.modal h2 {
+  margin-bottom: 16px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.modal p {
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.modal p strong {
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.modal .btn {
+  margin-top: 20px;
+  margin-right: 8px;
+  padding: 10px 20px;
+  background: var(--text-primary);
+  color: var(--bg-card);
+  border: none;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.modal .btn:hover {
+  opacity: 0.85;
+}
+
+.modal .btn-visited {
+  background: var(--color-visited);
+}
+
+.modal .btn-close {
+  background: transparent;
+  color: var(--text-secondary);
+  border: 1px solid var(--border-color);
+}
+
+.modal .btn-close:hover {
+  background: var(--bg-secondary);
+}
