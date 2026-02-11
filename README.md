@@ -4,7 +4,7 @@
 
 ## 预览
 
-访问 [GitHub Pages](https://jjydxfs.github.io/zen_map/) 查看在线演示。
+访问 [GitHub Pages](https://jjydxfs.github.io/ZenMap/) 查看在线演示。
 
 ## 功能
 
